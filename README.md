@@ -1,2 +1,2 @@
-# MM_Aplikacija_KTD2
+# MM_Aplikacija_KTD
 3.TzR
